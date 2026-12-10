@@ -21,7 +21,7 @@ https://www.figma.com/design/MesjluVtg942yAOkNj1DcS/02-%D0%9A%D0%BE%D0%BC%D0%B0%
 Ссылка на прототип (доступ «Anyone with the link → can view»):
 
 ```
-https://www.figma.com/proto/hQQJ3VmCXpr9EcNqcvDG4Z/02-%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0?node-id=1-2373&p=f&t=0ADWofw99duku6RP-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2337
+https://www.figma.com/proto/MesjluVtg942yAOkNj1DcS/02-%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0?node-id=96-1470&p=f&t=ODiJcWww4pxvsCFx-1&scaling=scale-down&content-scaling=fixed&page-id=28%3A2&starting-point-node-id=96%3A1434
 ```
 
 ## Где работаем
